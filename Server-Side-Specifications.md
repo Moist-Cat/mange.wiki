@@ -63,6 +63,8 @@ git clone https://github.com/Moist-Cat/mange
 
 2. Install python and the dependencies
 
+You can use `setup_dev.sh` or
+
 Use your package manager to install python. Create and activate a virtual environment called `env`.
 Then
 ```sh
