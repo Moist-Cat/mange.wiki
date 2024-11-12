@@ -104,14 +104,14 @@ Here we can find  the @mange@ script. The entry point of the application. We run
 
 Activates a "shell" to interact with the database using the ORM. Useful during testing/developing.
 ```sh
-./movieapp migrate
+./mange migrate
 ```
 
 Drops everything (if the database exists) and creates a new database.
 TODO: Block this command in production.
 
 ```sh
-./movieapp runserver
+./mange runserver
 ```
 
 Start the application.
