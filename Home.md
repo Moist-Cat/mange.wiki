@@ -1,6 +1,4 @@
-# Movie Recommendation App
-
-{{toc}}
+# Project
 
 ## Overview
 
