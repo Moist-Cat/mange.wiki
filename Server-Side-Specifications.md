@@ -1,4 +1,4 @@
-h2. Database Model.
+## Database Model.
 
 Company contains the necessary information required to uniquely identify a company along with some essential metadata and values required to calculate consumption.
 
@@ -32,14 +32,14 @@ Bill associates a company with what they consumed in a period of time. It also r
 |reading|integer|
 |over_limit|integer|
 
-h2. Software stack.
+## Software stack.
 
 Python >=3.10
 Flask
 PostgreSQL
 docker (for development setup) can be setup native too.
 
-h2. Python packages.
+## Python packages.
 ```sh
 blinker==1.8.2
 click==8.1.7
@@ -54,7 +54,7 @@ typing_extensions==4.12.2
 Werkzeug==3.0.4
 ```
 
-h2. Setting up development environment
+## Setting up development environment
 
 1. Clone the repository
 ```sh
@@ -89,11 +89,11 @@ The first one adds the main modules to the PYTHONPATH, the last one forces the a
 
 We are using SQLite for now so this step can be skipped.
 
-h2. Production Environment
+## Production Environment
 
 TODO
 
-h2. General Structure.
+## General Structure.
 
 1. Root directory
 
