@@ -52,6 +52,7 @@ psycopg==3.2.1
 SQLAlchemy==2.0.34
 typing_extensions==4.12.2
 Werkzeug==3.0.4
+flask_cors
 ```
 
 ## Setting up development environment
