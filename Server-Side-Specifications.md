@@ -1,5 +1,7 @@
 ## Database Model.
 
+![MERX of Database Model](https://github.com/Moist-Cat/mange/blob/master/informes/MERX.jpg)
+
 Company contains the necessary information required to uniquely identify a company along with some essential metadata and values required to calculate consumption.
 
 Company
