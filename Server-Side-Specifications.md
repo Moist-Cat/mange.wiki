@@ -135,3 +135,22 @@ In `server.py` we have the views/API endpoints.
 `manage.py` contains the definiton of the commands we use with `./mange`
 
 `conf.py` contains the configuration files.
+
+## Plugins
+### Description
+
+The plugins folder is located at `src/plugins`. This folder has an `__init\__.py` file with the base controller defining the interface and and `env/` folder with the dependencies specific for the installed controllers.
+
+### Use
+
+The endpoints are:
+
+- `/api/plugin/` ; list plugins
+- `/api/plugin/<name>` ; POST only, export data to $<name>$ format
+
+The POST body must contain a "data" field with valid HTML. The endpoint will return a JSON string with the result in the "data" field in form of a base64 encoded string. Decode it and save it in the user's machine.
+
+### How to add a plugin
+
+Create a `<name>.py` file and import the base controller. The export method receives a string (usually HTML) and returns bytes. Install all required dependencies in the `env/` folder *inside* `plugins/`
+No reload required.
